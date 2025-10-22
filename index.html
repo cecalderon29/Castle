@@ -1,44 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Castle Gate Passcode</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lock Screen</title>
+  <link rel="stylesheet" href="lockscreen.css" />
 </head>
 <body>
-    <div class="scene" role="application" aria-label="Castle gate passcode">
-        <div class="tower left" aria-hidden="true">
-            <div class="gate planks" id="leftGate">
-                <div class="stud left"></div>
-            </div>
-        </div>
+  <div class="lock-content">
+    <div class="time" id="main-time">01:42 PM</div>
+    <div class="date" id="date">Wednesday, October 22</div>
 
-        <div class="center">
-            <div class="scroll" role="note" aria-live="polite">
-                <div class="text">only she who knows the day of our union may enter here</div>
-            </div>
-
-            <div class="lock" aria-hidden="false">
-                <div class="display" aria-live="polite" id="codeDisplay">• • • •</div>
-
-                <div class="pad" id="pad">
-                    <!-- numeric keys will be injected -->
-                </div>
-
-                <div class="helpers">
-                    <div class="hint">Click the numbers on the lock</div>
-                    <div class="status" id="status" aria-live="assertive"></div>
-                </div>
-            </div>
-        </div>
-
-        <div class="tower right" aria-hidden="true">
-            <div class="gate planks" id="rightGate">
-                <div class="stud right"></div>
-            </div>
-        </div>
+    <div class="passcode-dots" id="passcode-dots">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
     </div>
+
+    <p class="welcome">Enter Passcode (Hint: Our Anniversary)</p>
+
+    <div class="keypad">
+      <button>1</button><button>2</button><button>3</button>
+      <button>4</button><button>5</button><button>6</button>
+      <button>7</button><button>8</button><button>9</button>
+      <button class="delete">Delete</button><button>0</button>
+    </div>
+  </div>
+
+  <script src="lockscreen.js"></script>
 </body>
 </html>

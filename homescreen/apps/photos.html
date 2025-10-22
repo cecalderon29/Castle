@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photos</title>
+  <link rel="stylesheet" href="appstyle.css" />
+</head>
+<body class="photos-app">
+  <div class="app-header">
+    <button class="back" onclick="goHome()">←</button>
+    <h2>Photos</h2>
+  </div>
+
+  <div class="photos-grid">
+    <img src="photos/pic1.jpg" alt="Photo 1" />
+    <img src="photos/pic2.jpg" alt="Photo 2" />
+    <img src="photos/pic3.jpg" alt="Photo 3" />
+    <img src="photos/pic4.jpg" alt="Photo 4" />
+    <img src="photos/pic5.jpg" alt="Photo 5" />
+    <img src="photos/pic6.jpg" alt="Photo 6" />
+    <img src="photos/pic7.jpg" alt="Photo 7" />
+    <img src="photos/pic8.jpg" alt="Photo 8" />
+  </div>
+
+  <script>
+    function goHome() {
+      window.location.href = "homescreen.html";
+    }
+  </script>
+</body>
+</html>

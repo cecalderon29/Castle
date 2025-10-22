@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages</title>
+  <link rel="stylesheet" href="appstyle.css">
+  <style>
+    .chat-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 12px;
+      gap: 10px;
+      background: #000;
+      overflow-y: auto;
+    }
+
+    .message {
+      max-width: 70%;
+      padding: 10px 14px;
+      border-radius: 16px;
+      line-height: 1.4;
+      font-size: 15px;
+    }
+
+    .from-me {
+      align-self: flex-end;
+      background: #007aff;
+      color: white;
+      border-bottom-right-radius: 4px;
+    }
+
+    .from-her {
+      align-self: flex-start;
+      background: #222;
+      color: white;
+      border-bottom-left-radius: 4px;
+    }
+
+    .input-bar {
+      padding: 8px;
+      background: #111;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .input-bar input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 18px;
+      border: none;
+      background: #222;
+      color: white;
+    }
+
+    .send-btn {
+      background: #007aff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 18px;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-header">
+    <button class="back-button" onclick="window.location.href='../homescreen.html'">←</button>
+    <div class="app-title">Messages</div>
+  </div>
+
+  <div class="chat-container">
+    <div class="message from-her">Hey, what are you doing? 💬</div>
+    <div class="message from-me">Just thinking about you 😌</div>
+    <div class="message from-her">Aww really? Why?</div>
+    <div class="message from-me">Because you’re literally the best girlfriend in the world 💖</div>
+    <div class="message from-her">🥹 stopppp you’re making me blush</div>
+    <div class="message from-me">Good 😏</div>
+  </div>
+
+  <div class="input-bar">
+    <input type="text" placeholder="iMessage..." readonly>
+    <button class="send-btn">↑</button>
+  </div>
+</body>
+</html>

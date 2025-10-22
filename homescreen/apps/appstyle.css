@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #fafafa;
+  color: #111;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f2f2f7;
+  padding: 12px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.app-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.back {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #007aff;
+  cursor: pointer;
+}
+
+/* Notes App */
+.note-content {
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  flex: 1;
+  background: #fffbe6;
+}
+
+/* Music App */
+.music-list {
+  padding: 20px;
+}
+
+.song {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.song a {
+  color: #007aff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.song a:hover {
+  text-decoration: underline;
+}
+
+/* Photos App */
+.photos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  padding: 5px;
+  flex: 1;
+  background: #000;
+}
+
+.photos-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.photos-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Mobile: make photos a single column with square tiles */
+@media (max-width: 600px) {
+  .photos-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .photos-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* keeps the image square */
+    object-fit: cover; /* crop to fill the square */
+    height: auto; /* let aspect-ratio determine height */
+    border-radius: 6px;
+  }
+}
